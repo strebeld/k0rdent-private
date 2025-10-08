@@ -1,0 +1,16 @@
+apiVersion: k0rdent.mirantis.com/v1beta1
+kind: ClusterDeployment
+metadata:
+  name: my-azure-clusterdeployment1
+  namespace: kcm-system
+spec:
+  template: azure-standalone-cp-1-0-13 # name of the clustertemplate
+  credential: azure-cluster-identity-cred
+  config:
+    clusterLabels: {}
+    location: "centralus" # Select your desired Azure Location
+    subscriptionID: 687432686487328 # Enter the Subscription ID used earlier
+    controlPlane:
+      vmSize: Standard_A4_v2
+    worker:
+      vmSize: Standard_A4_v2
