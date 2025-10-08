@@ -1,2 +1,1 @@
-# sec-app
-# k0rdent-private
+# k0rdent-private cluster deployment to Azure with releated service.
